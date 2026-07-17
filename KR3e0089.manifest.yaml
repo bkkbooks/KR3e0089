@@ -32,17 +32,17 @@ assets:
   - {seq: 9, filename: KR3e0089_009.yaml, hash: 'sha256:b9916ccc123949507dd48d27cd3c9d33a2204b039c74def9b50cefb9d38536de'}
   - {seq: 10, filename: KR3e0089_010.yaml, hash: 'sha256:c11061ba16fb2f1e0f9c2842b2d31883164f1183ea37f0ebe8713706450b871f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3e0089_000.markers.yaml, hash: 'sha256:1a7d7757f07f63ca64e21f8b20ff0475dbabc6051096299f13b008e5fce42e43'}
-  - {seq: 1, role: markers, filename: assets/KR3e0089_001.markers.yaml, hash: 'sha256:9c6491092cd37112ee33a8a8304960503b19a13883d420a8e915c6d1d6582258'}
-  - {seq: 2, role: markers, filename: assets/KR3e0089_002.markers.yaml, hash: 'sha256:fc58ab43ae90d667c36c87b42182e3db1e46f463f48c821f18994e00d37f69bb'}
-  - {seq: 3, role: markers, filename: assets/KR3e0089_003.markers.yaml, hash: 'sha256:37164ab372d98785422f73f9874c9bb5cf7cae03060b314553dfb00590650dac'}
-  - {seq: 4, role: markers, filename: assets/KR3e0089_004.markers.yaml, hash: 'sha256:49246f529d9f19c9b10e80e91f7672e45bf6ea70680d182ad394ab53aa2c59c4'}
-  - {seq: 5, role: markers, filename: assets/KR3e0089_005.markers.yaml, hash: 'sha256:88dbb0a5d24e3356c012767c017f4d66b2fc5590ef50c6984eede75530a56421'}
-  - {seq: 6, role: markers, filename: assets/KR3e0089_006.markers.yaml, hash: 'sha256:6b4213b23a178834d8ec377e74cac386aa460abbc8fa0d48f8c7bd077af8bb3b'}
-  - {seq: 7, role: markers, filename: assets/KR3e0089_007.markers.yaml, hash: 'sha256:f4b106d942602b3cd3a4c49e3cc4a10760b5f961d15023fd7f1c21a21a3522c2'}
-  - {seq: 8, role: markers, filename: assets/KR3e0089_008.markers.yaml, hash: 'sha256:8c183fb94e6690e29ecbebe9f8be6d7527fba076ff2e76fe41ca033910dd20b4'}
-  - {seq: 9, role: markers, filename: assets/KR3e0089_009.markers.yaml, hash: 'sha256:8621db4c91c40339c4abe79fa78373a1befcc85e3515e6f66c02bda602283afd'}
-  - {seq: 10, role: markers, filename: assets/KR3e0089_010.markers.yaml, hash: 'sha256:e0691cefa802983c3af230965312eb3c626bc99dd3b301c76b1f0337296c0fa8'}
+  - {seq: 0, role: markers, filename: assets/KR3e0089_000.markers.yaml, hash: 'sha256:9caddefc7bfe412727fe00d243bb6f8a5cd282dbac81f979be14bba483c78f64'}
+  - {seq: 1, role: markers, filename: assets/KR3e0089_001.markers.yaml, hash: 'sha256:4b1af0aa93402205978e6ccdc7e9682ea094efefd0072fc833443bac130de4bd'}
+  - {seq: 2, role: markers, filename: assets/KR3e0089_002.markers.yaml, hash: 'sha256:87ed7dd617bd23ef6c2e795ae4839c7c19a7e31f9169afcc0fe7571cb475fffc'}
+  - {seq: 3, role: markers, filename: assets/KR3e0089_003.markers.yaml, hash: 'sha256:8a83f1b06d2b874658327488d2cfee4f06613102a0056e79d1be6edf2e361924'}
+  - {seq: 4, role: markers, filename: assets/KR3e0089_004.markers.yaml, hash: 'sha256:15a3ca1fd7b3b3013a1815b35dad36c90590deb0c8162b8d19984c4c6c9add00'}
+  - {seq: 5, role: markers, filename: assets/KR3e0089_005.markers.yaml, hash: 'sha256:6a50727a5893984c3af7b91c4e192c4d122c2de1c74a545752028b3f84b31ae0'}
+  - {seq: 6, role: markers, filename: assets/KR3e0089_006.markers.yaml, hash: 'sha256:bfa0a07c3cd88f93e26c2578a1f6da3b35f4b38178462e021827447f7815f12f'}
+  - {seq: 7, role: markers, filename: assets/KR3e0089_007.markers.yaml, hash: 'sha256:e527e4e90239f1bb022c6a7253d40fa0d53c715193eff182801b29e6fd71a2f0'}
+  - {seq: 8, role: markers, filename: assets/KR3e0089_008.markers.yaml, hash: 'sha256:d738f0530803b266bd5768225aa052d13a34283be4f9d9b2efb565dbd63dad00'}
+  - {seq: 9, role: markers, filename: assets/KR3e0089_009.markers.yaml, hash: 'sha256:fc7e8823c35b8ca3e3ab1a7314fc842ae465b590cfba60990c126059c933dd0a'}
+  - {seq: 10, role: markers, filename: assets/KR3e0089_010.markers.yaml, hash: 'sha256:0047d2c2e1c606cd008c6ad5acd638f7b613c97b97cb5a1ab91a5fd16a2c7b13'}
 table_of_contents:
 - ref:
     seq: 0
@@ -194,7 +194,7 @@ table_of_contents:
   label: 卷十
   type: section
   level: 1
-hash: sha256:6d908f320015705bcdded4843cff3cd0f2424754676168b077ba6163313d84aa
+hash: sha256:9af35ebfb82e5ff55eadc59e4e31384387b612c0c9027a1ca7e8334726a479cb
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
